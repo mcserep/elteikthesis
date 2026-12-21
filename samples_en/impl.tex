@@ -127,3 +127,29 @@ Source of example: \href{https://www.inf.u-szeged.hu/actacybernetica/}{Acta Cybe
 \State \textbf{return} ${\cal L}_Q$
 \end{algorithmic}
 \end{algorithm}
+
+
+% Mandatory AI usage summary (per ELTE FI Dean's Instruction No. 1/2026 (III.26.)).
+% In a BSc thesis, this section belongs in the developer documentation;
+% in an MSc thesis, it should be placed in the methodology chapter instead.
+% Detailed usage logs or long tables may be moved to an appendix, provided this
+% section summarizes the overall AI usage and references the appendix.
+\section{\aiusagelabel}
+\label{sec:ai-usage}
+
+In accordance with the faculty regulations on the use of artificial intelligence, this section provides an overview of all AI tools used during the preparation of the thesis (or explicitly states if no AI tools were used). In addition to this summary, individual instances of AI assistance must also be indicated in place (e.g., via footnotes in the text or comments in the source code), and the signed student declaration form must be attached to the submitted work. Table~\ref{tab:ai-usage} shows an example structure aligned with the official declaration form.
+
+\begin{table}[H]
+	\centering
+	\begin{tabular}{ | >{\raggedright\arraybackslash}p{0.20\textwidth} | >{\raggedright\arraybackslash}p{0.30\textwidth} | >{\raggedright\arraybackslash}p{0.18\textwidth} | >{\raggedright\arraybackslash}p{0.18\textwidth} | }
+		\hline
+		\textbf{\aipurposelabel} & \textbf{\aimethodlabel} & \textbf{\aitoollabel} & \textbf{\aipartlabel} \\
+		\hline \hline
+		Language proofreading & Reviewing grammar and phrasing; all suggestions were manually verified and revised. & ChatGPT & Entire thesis \\
+		\hline
+		Code assistance & Generating boilerplate unit tests, followed by manual review, adaptation, and testing. & GitHub Copilot & Chapter~\ref{ch:impl} (implementation) \\
+		\hline
+	\end{tabular}
+	\caption{Summary of AI tool usage (example)}
+	\label{tab:ai-usage}
+\end{table}

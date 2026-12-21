@@ -39,6 +39,14 @@ See the `elteikthesis_minted.tex` file for example and this [documentation](http
 *Overleaf* is a free, easy to use online, collaborative LaTeX editor; similar like e.g. Google Docs, but for LateX documents.
 You can also find the latest release of this ELTE FI bachelor and master thesis template [on Overleaf](https://www.overleaf.com/latex/templates/elte-fi-thesis-template/scjzzzbjvwfz).
 
+## AI usage disclosure
+
+Under [ELTE FI Dean's Instruction No. 1/2026 (III.26.)](https://www.inf.elte.hu/dstore/document/327235/1_2026_sz_dekani_utasitas.pdf) (point 3 and Annex 3; see the [ELTE FI AI regulations page](https://www.inf.elte.hu/mesterseges-intelligencia-szabalyzat) for the latest rules and declaration forms), documenting the use of artificial intelligence tools in theses involves three requirements:
+
+* **AI usage summary inside the thesis:** Include an overview of AI usage for the entire thesis using the localized `\aiusagelabel` section title and table header labels (`\aipurposelabel`, `\aimethodlabel`, `\aitoollabel`, `\aipartlabel`; see the example in `samples_en/impl.tex`). For a BSc thesis (*szakdolgozat*), this section typically belongs in the developer documentation; for an MSc thesis (*diplomamunka*), it should be placed in the methodology chapter instead. Detailed tables may be moved to an appendix as long as the main chapter summarizes AI usage and references the appendix.
+* **Signed student declaration form (Annex 3):** The signed declaration must be attached to the submitted work, even if no AI tools were used (by selecting the corresponding option on the form). It can either be submitted separately or included in the compiled PDF via the commented-out `\includepdf` line in `elteikthesis_en.tex`.
+* **In-place attribution:** Every occurrence of AI assistance must also be marked where it is used (e.g., via a footnote in the text or a comment in the source code).
+
 ## Required packages (without completeness)
 
 **Image handling:**
