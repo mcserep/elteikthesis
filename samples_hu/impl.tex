@@ -127,3 +127,29 @@ Példa forrása: \href{https://www.inf.u-szeged.hu/actacybernetica/}{Acta Cybern
 \State \textbf{return} ${\cal L}_Q$
 \end{algorithmic}
 \end{algorithm}
+
+
+% Kötelező MI-használati összefoglalás (az ELTE IK 1/2026 (III.26.) sz. dékáni utasítása alapján).
+% BSc szakdolgozat esetén ez a szakasz a fejlesztői dokumentációba tartozik;
+% MSc diplomamunka esetén a módszertani fejezetben kell elhelyezni.
+% Részletes használati naplók vagy hosszú táblázatok mellékletbe is helyezhetők,
+% amennyiben ez a szakasz összefoglalja a teljes MI-használatot és hivatkozik a mellékletre.
+\section{\aiusagelabel}
+\label{sec:ai-usage}
+
+A mesterséges intelligencia használatára vonatkozó kari szabályzat értelmében ebben a szakaszban szükséges összefoglalni a dolgozat elkészítése során felhasznált MI-eszközöket (vagy rögzíteni, ha MI-eszköz nem került felhasználásra). Az áttekintő összefoglalás mellett az MI-használatot a felhasználás helyén is jelölni kell (pl. lábjegyzetben vagy forráskódkommentben), valamint a beadott dolgozathoz csatolni kell az aláírt hallgatói nyilatkozatot. A~\ref{tab:ai-usage}.~táblázat a hivatalos nyilatkozat oszlopaihoz igazodó mintát mutat be.
+
+\begin{table}[H]
+	\centering
+	\begin{tabular}{ | >{\raggedright\arraybackslash}p{0.20\textwidth} | >{\raggedright\arraybackslash}p{0.30\textwidth} | >{\raggedright\arraybackslash}p{0.18\textwidth} | >{\raggedright\arraybackslash}p{0.18\textwidth} | }
+		\hline
+		\textbf{\aipurposelabel} & \textbf{\aimethodlabel} & \textbf{\aitoollabel} & \textbf{\aipartlabel} \\
+		\hline \hline
+		Nyelvi lektorálás & Nyelvtani és stilisztikai javaslatok ellenőrzése, felülvizsgálata és átdolgozása. & ChatGPT & Teljes dolgozat \\
+		\hline
+		Kódolási támogatás & Egységtesztek vázának generálása, majd kézi ellenőrzése, feladathoz illesztése és tesztelése. & GitHub Copilot & \ref{ch:impl}.~fejezet (implementáció) \\
+		\hline
+	\end{tabular}
+	\caption{MI-eszközök felhasználásának összefoglalása (minta)}
+	\label{tab:ai-usage}
+\end{table}

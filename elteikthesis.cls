@@ -121,6 +121,12 @@
 		\newcommand{\lstnomencl}{Jelölésjegyzék}
 		\newcommand{\todolabel}{Teendők listája}
 		\newcommand{\acklabel}{Köszönetnyilvánítás}
+
+		\newcommand{\aiusagelabel}{MI-eszközök használata}
+		\newcommand{\aipurposelabel}{Milyen céllal?}
+		\newcommand{\aimethodlabel}{Milyen módon?}
+		\newcommand{\aitoollabel}{Mely MI-eszközzel?}
+		\newcommand{\aipartlabel}{A dolgozat mely részében?}
 	}
 	{ % English
 		\newcommand{\authorlabel}{Author}
@@ -144,6 +150,12 @@
 		\newcommand{\lstnomencl}{List of Symbols}
 		\newcommand{\todolabel}{Todo list}
 		\newcommand{\acklabel}{Acknowledgements}
+
+		\newcommand{\aiusagelabel}{Usage of AI tools}
+		\newcommand{\aipurposelabel}{Purpose}
+		\newcommand{\aimethodlabel}{Method}
+		\newcommand{\aitoollabel}{AI tool}
+		\newcommand{\aipartlabel}{Part of the work}
 	}
 }
 % ------------------------------
@@ -381,7 +393,7 @@
 
 % ------------------------------
 % Include PDF documents
-% For topic declaration page
+% For topic declaration and AI usage declaration pages
 \RequirePackage{pdfpages}
 % ------------------------------
 
